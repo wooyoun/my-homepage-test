@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agri Policy & Data Strategy Lab</title>
+    <!-- 구글 폰트 적용 (Noto Sans KR, Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- 기본 스타일시트 연동 -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Chart.js 라이브러리 추가 -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- 네비게이션 헤더 -->
+    <header id="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="#">Agri<span>Strategy</span>Lab</a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="#policy">POLICY PLATFORM</a></li>
+                    <li><a href="#data">DATA ENGINE</a></li>
+                    <li><a href="#cases">EXECUTION CASES</a></li>
+                    <li><a href="#insights">STRATEGIC INSIGHTS</a></li>
+                </ul>
+                <button class="mobile-menu-btn" aria-label="메뉴 열기">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-content">
+                <h1 class="hero-title">Designing Sustainable Livestock Policy with Data.</h1>
+                <p class="hero-subtitle">축종을 넘어 지속가능한 농축산 전략을 설계합니다.</p>
+                <div class="hero-buttons">
+                    <a href="#cases" class="btn btn-primary">사례 보기</a>
+                    <a href="#data" class="btn btn-outline">데이터 탐색</a>
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+        </section>
+
+        <!-- Featured Strategy Areas (POLICY PLATFORM) -->
+        <section id="policy" class="section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>POLICY PLATFORM</h2>
+                    <p>농축산 정책 혁신을 총괄하는 상위 전략 영역</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🌿</div>
+                        <h3>축산환경 통합 전략</h3>
+                        <p>악취, 분뇨, 환경관리 모델 등 지속가능한 환경 구축을 위한 혁신 전략을 제시합니다.</p>
+                        <a href="#" class="read-more">자세히 보기 &rarr;</a>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🏷️</div>
+                        <h3>축종별 브랜드 모델</h3>
+                        <p>한우, 양돈(인삼포크 등), 계란 등 다양한 형태의 맞춤형 브랜드 정책 모델을 설계합니다.</p>
+                        <a href="#" class="read-more">자세히 보기 &rarr;</a>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔍</div>
+                        <h3>품질인증·유통 관리</h3>
+                        <p>투명하고 신뢰성 높은 통합관리 체계 및 품질인증 시스템을 설계합니다.</p>
+                        <a href="#" class="read-more">자세히 보기 &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DATA ENGINE & Latest Reports -->
+        <section id="data" class="section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>DATA ENGINE & REPORTS</h2>
+                    <p>데이터 시각화 중심의 분석 시스템 및 최신 보고서</p>
+                </div>
+
+                <div class="data-layout">
+                    <!-- Data Snapshot (Chart Area) -->
+                    <div class="data-snapshot-box">
+                        <h3>산업별 환경 지표 미리보기</h3>
+                        <div class="chart-container">
+                            <canvas id="envChart"></canvas>
+                        </div>
+                        <p class="chart-desc">* 시계열 및 센서 데이터를 융합한 분석 사례의 예시입니다.</p>
+                    </div>
+
+                    <!-- Latest Reports -->
+                    <div class="reports-box">
+                        <h3>최신 정책 및 분석 리포트</h3>
+                        <div class="report-list">
+                            <a href="#" class="report-item">
+                                <span class="report-tag tag-policy">정책</span>
+                                <h4>2026 탄소중립 축산 거버넌스 로드맵</h4>
+                                <span class="report-date">2026.03.01</span>
+                            </a>
+                            <a href="#" class="report-item">
+                                <span class="report-tag tag-data">데이터</span>
+                                <h4>양돈 악취 저감 시설 도입 효과 분석</h4>
+                                <span class="report-date">2026.02.15</span>
+                            </a>
+                            <a href="#" class="report-item">
+                                <span class="report-tag tag-brand">브랜드</span>
+                                <h4>지역 특화 한우 브랜드 시장 진입 전략</h4>
+                                <span class="report-date">2026.01.28</span>
+                            </a>
+                        </div>
+                        <a href="#" class="btn btn-outline full-width mt-1">연구자료 모아보기</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXECUTION CASES -->
+        <section id="cases" class="section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>EXECUTION CASES</h2>
+                    <p>연구가 아닌 실행 가능한 모델을 검증한 사례 포트폴리오</p>
+                </div>
+
+                <div class="portfolio-grid">
+                    <!-- Case 1 -->
+                    <div class="portfolio-item">
+                        <div class="portfolio-img bg-cover-1"></div>
+                        <div class="portfolio-content">
+                            <h4>지역 한우 브랜드 육성 사례</h4>
+                            <p>생산부터 유통 전 과정을 아우르는 지역 협력형 성공 모델 구축</p>
+                        </div>
+                    </div>
+                    <!-- Case 2 -->
+                    <div class="portfolio-item">
+                        <div class="portfolio-img bg-cover-2"></div>
+                        <div class="portfolio-content">
+                            <h4>양돈 특화 브랜드 구축</h4>
+                            <p>품질 차별화 및 위생 관리 강화를 통한 프리미엄 '인삼포크' 런칭 사례</p>
+                        </div>
+                    </div>
+                    <!-- Case 3 -->
+                    <div class="portfolio-item">
+                        <div class="portfolio-img bg-cover-3"></div>
+                        <div class="portfolio-content">
+                            <h4>축산환경 개선 프로젝트</h4>
+                            <p>스마트 센서 활용 및 분뇨 처리 인프라 재설계를 통한 악취 민원 70% 감소 달성</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STRATEGIC INSIGHTS -->
+        <section id="insights" class="section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>STRATEGIC INSIGHTS</h2>
+                    <p>거시 산업 분석 및 미래 전략 (ESG / 식량안보 / 리스크 분석)</p>
+                </div>
+
+                <div class="insights-grid">
+                    <div class="insight-card">
+                        <h3 class="insight-title">ESG & 탄소중립 대응 전략</h3>
+                        <p>국내외 환경 규제 변화에 맞춘 농가 단위의 대응 방안과 정책 지원 체계를 제안합니다.</p>
+                    </div>
+                    <div class="insight-card">
+                        <h3 class="insight-title">원자재 가격 리스크 분석</h3>
+                        <p>에너지, 사료 등 글로벌 공급망 변동성에 대비한 가격 헤징 및 생존 전략을 다룹니다.</p>
+                    </div>
+                    <div class="insight-card">
+                        <h3 class="insight-title">산업 구조 변화 및 투자</h3>
+                        <p>기업농의 증가 및 스마트팜 도입 등 거시적 트렌드를 바탕으로 농축산 분야 투자 인사이트를 제공합니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section bg-navy text-white text-center">
+            <div class="container">
+                <h2 class="mb-1">정책 협업 및 프로젝트 문의</h2>
+                <p class="mb-2">Execution-Based Agri Strategy Think Tank가 최적의 솔루션을 함께 설계합니다.</p>
+                <form class="contact-form">
+                    <input type="email" placeholder="이메일 주소를 입력해주세요" required>
+                    <button type="submit" class="btn btn-gold">협업 논의하기</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <p class="footer-logo">Agri<span>Strategy</span>Lab</p>
+                <p>농축산 전반의 정책 설계, 환경 전략, 브랜드 전략 플랫폼</p>
+            </div>
+            <div class="footer-copyright">
+                &copy; 2026 Agri Policy & Data Strategy Lab. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- 로컬 자바스크립트 연동 -->
+    <script src="script.js"></script>
+</body>
+</html>
